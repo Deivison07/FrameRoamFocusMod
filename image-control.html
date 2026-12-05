@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FrameRoam Focus</title>
+    <link rel="stylesheet" href="image-control.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="toolbar">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="name" class="name"></span>
+        <span class="spacer"></span>
+        <div class="group">
+          <button id="zoom-out" type="button" data-i18n-title="zoomOut" data-i18n-aria-label="zoomOut">−</button>
+          <span id="zoom" class="zoom">100%</span>
+          <button id="zoom-in" type="button" data-i18n-title="zoomIn" data-i18n-aria-label="zoomIn">+</button>
+        </div>
+        <button id="fit" type="button" data-i18n="fit" data-i18n-title="imageFit" data-i18n-aria-label="imageFit">Fit</button>
+        <button id="actual" type="button" data-i18n-title="imageActualSize" data-i18n-aria-label="imageActualSize">1:1</button>
+        <button id="rotate" type="button" data-i18n-title="rotate" data-i18n-aria-label="rotate">↻</button>
+        <button id="fullscreen" type="button" aria-pressed="false" data-i18n-title="fullscreen" data-i18n-aria-label="fullscreen">⛶</button>
+        <button id="close" class="danger" type="button" data-i18n-title="imageClose" data-i18n-aria-label="imageClose">✕</button>
+      </header>
+
+      <section id="stage" class="stage" tabindex="0" data-i18n-aria-label="imagePreview">
+        <img id="ghost" class="ghost" alt="" aria-hidden="true" draggable="false" hidden>
+        <div id="screen" class="screen">
+          <img id="live" alt="" draggable="false" hidden>
+        </div>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+      </section>
+
+      <footer class="footer">
+        <span id="screen-info"></span>
+        <span id="image-info"></span>
+        <span class="hint" data-i18n="imageHint"></span>
+      </footer>
+    </main>
+    <script src="shared/image-tools.js"></script>
+    <script src="shared/gallery-store.js"></script>
+    <script src="image-control.js"></script>
+  </body>
+</html>

@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "ملء الشاشة (F)"
    },
+   "imageMenuGallery": {
+      "message": "إضافة إلى معرض الصور"
+   },
+   "imageMenuScreen": {
+      "message": "إرسال إلى الشاشة الثانية"
+   },
    "localProcessing": {
       "message": "المعالجة على الجهاز"
    },

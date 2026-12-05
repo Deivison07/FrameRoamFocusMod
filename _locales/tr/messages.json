@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "Tam ekran (F)"
    },
+   "imageMenuGallery": {
+      "message": "Görsel galerisine ekle"
+   },
+   "imageMenuScreen": {
+      "message": "İkinci monitöre gönder"
+   },
    "localProcessing": {
       "message": "Cihazda işleme"
    },

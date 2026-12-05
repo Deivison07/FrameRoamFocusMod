@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "เต็มหน้าจอ (F)"
    },
+   "imageMenuGallery": {
+      "message": "เพิ่มลงในแกลเลอรีรูปภาพ"
+   },
+   "imageMenuScreen": {
+      "message": "ส่งไปยังจอที่สอง"
+   },
    "localProcessing": {
       "message": "ประมวลผลในอุปกรณ์"
    },

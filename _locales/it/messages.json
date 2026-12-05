@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "Schermo intero (F)"
    },
+   "imageMenuGallery": {
+      "message": "Aggiungi alla galleria di immagini"
+   },
+   "imageMenuScreen": {
+      "message": "Invia al secondo monitor"
+   },
    "localProcessing": {
       "message": "Elaborazione sul dispositivo"
    },

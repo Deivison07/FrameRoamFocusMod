@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "Полный экран (F)"
    },
+   "imageMenuGallery": {
+      "message": "Добавить в галерею изображений"
+   },
+   "imageMenuScreen": {
+      "message": "Отправить на второй монитор"
+   },
    "localProcessing": {
       "message": "Обработка на устройстве"
    },

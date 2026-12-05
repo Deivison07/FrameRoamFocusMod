@@ -56,6 +56,143 @@
    "fullscreenUnavailable": {
       "message": "Tela cheia indisponível."
    },
+   "galleryAddLocal": {
+      "message": "Adicionar do computador"
+   },
+   "galleryAddedOne": {
+      "message": "1 imagem adicionada"
+   },
+   "galleryAddedOther": {
+      "message": "$COUNT$ imagens adicionadas",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "galleryClearFilter": {
+      "message": "Mostrar todas"
+   },
+   "galleryCountOne": {
+      "message": "1 imagem"
+   },
+   "galleryCountOther": {
+      "message": "$COUNT$ imagens",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "galleryDelete": {
+      "message": "Excluir"
+   },
+   "galleryDeleted": {
+      "message": "Imagem excluída"
+   },
+   "galleryDropHint": {
+      "message": "Solte as imagens para adicionar"
+   },
+   "galleryEmpty": {
+      "message": "Nenhuma imagem ainda"
+   },
+   "galleryEmptyHint": {
+      "message": "Adicione imagens do computador, arraste-as para cá ou cole com Ctrl+V. Em qualquer site, clique com o botão direito numa imagem e escolha FrameRoam Focus › Adicionar à galeria de imagens."
+   },
+   "galleryFrom": {
+      "message": "De"
+   },
+   "galleryFromComputer": {
+      "message": "Computador"
+   },
+   "galleryLinkBadge": {
+      "message": "Só o link"
+   },
+   "galleryLinkOnly": {
+      "message": "O site não permitiu salvar uma cópia, então só o endereço da imagem foi guardado. Ela pode deixar de carregar se o site removê-la."
+   },
+   "galleryNoMatch": {
+      "message": "Nenhuma imagem foi adicionada neste período"
+   },
+   "galleryOpenFailed": {
+      "message": "Não foi possível abrir a imagem no segundo monitor."
+   },
+   "galleryOpenSource": {
+      "message": "Abrir a página de onde a imagem veio"
+   },
+   "galleryPeriod": {
+      "message": "Adicionadas em"
+   },
+   "gallerySendShort": {
+      "message": "Segundo monitor"
+   },
+   "gallerySendToScreen": {
+      "message": "Mostrar no segundo monitor"
+   },
+   "galleryShowing": {
+      "message": "$SHOWN$ de $TOTAL$ imagens",
+      "placeholders": {
+         "shown": {
+            "content": "$1"
+         },
+         "total": {
+            "content": "$2"
+         }
+      }
+   },
+   "gallerySkipped": {
+      "message": "Ignorados por não serem imagens: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "galleryTitle": {
+      "message": "Galeria de imagens"
+   },
+   "galleryTo": {
+      "message": "Até"
+   },
+   "galleryUnavailable": {
+      "message": "Imagem indisponível"
+   },
+   "galleryUndo": {
+      "message": "Desfazer"
+   },
+   "imageActualSize": {
+      "message": "Tamanho real (1)"
+   },
+   "imageClose": {
+      "message": "Fechar (Esc)"
+   },
+   "imageFit": {
+      "message": "Ajustar à tela (0)"
+   },
+   "imageHint": {
+      "message": "Role para dar zoom · Arraste para mover · Clique duplo para ajustar"
+   },
+   "imageLoadFailed": {
+      "message": "Não foi possível carregar esta imagem. O site pode bloquear o uso dela fora da própria página."
+   },
+   "imageLoading": {
+      "message": "Carregando imagem…"
+   },
+   "imageMenuGallery": {
+      "message": "Adicionar à galeria de imagens"
+   },
+   "imageMenuScreen": {
+      "message": "Enviar para o segundo monitor"
+   },
+   "imagePreview": {
+      "message": "Segunda tela em escala. Role para dar zoom e arraste para mover a imagem."
+   },
+   "imageSameScreen": {
+      "message": "Mesmo monitor: a imagem abriu na janela ao lado"
+   },
+   "imageTitle": {
+      "message": "Imagem"
+   },
    "localProcessing": {
       "message": "Processamento local"
    },
@@ -127,6 +264,24 @@
    },
    "optionsYoutubeButton": {
       "message": "Mostrar o botão de segunda tela na barra do player do YouTube"
+   },
+   "periodAll": {
+      "message": "Qualquer data"
+   },
+   "periodCustom": {
+      "message": "Datas personalizadas"
+   },
+   "periodMonth": {
+      "message": "Últimos 30 dias"
+   },
+   "periodToday": {
+      "message": "Hoje"
+   },
+   "periodWeek": {
+      "message": "Últimos 7 dias"
+   },
+   "periodYesterday": {
+      "message": "Ontem"
    },
    "playPause": {
       "message": "Reproduzir ou pausar (Espaço)"

@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "全屏 (F)"
    },
+   "imageMenuGallery": {
+      "message": "添加到图片库"
+   },
+   "imageMenuScreen": {
+      "message": "发送到第二台显示器"
+   },
    "localProcessing": {
       "message": "仅在设备上处理"
    },

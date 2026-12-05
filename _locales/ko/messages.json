@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "전체화면 (F)"
    },
+   "imageMenuGallery": {
+      "message": "이미지 갤러리에 추가"
+   },
+   "imageMenuScreen": {
+      "message": "두 번째 모니터로 보내기"
+   },
    "localProcessing": {
       "message": "기기 내 처리"
    },

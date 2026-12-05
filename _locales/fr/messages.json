@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "Plein écran (F)"
    },
+   "imageMenuGallery": {
+      "message": "Ajouter à la galerie d'images"
+   },
+   "imageMenuScreen": {
+      "message": "Envoyer vers le second écran"
+   },
    "localProcessing": {
       "message": "Traitement sur l’appareil"
    },

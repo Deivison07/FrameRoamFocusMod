@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FrameRoam Focus</title>
+    <link rel="stylesheet" href="gallery.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="brand">
+        <span class="mark" aria-hidden="true"><span></span></span>
+        <span class="heading">
+          <strong data-i18n="galleryTitle">Image gallery</strong>
+          <small id="count"></small>
+        </span>
+        <button id="add" class="primary" type="button">
+          <span aria-hidden="true">+</span>
+          <span data-i18n="galleryAddLocal">Add from computer</span>
+        </button>
+        <input id="files" type="file" accept="image/*" multiple hidden>
+      </header>
+
+      <section class="filters">
+        <label class="field">
+          <span data-i18n="galleryPeriod">Added on</span>
+          <select id="period">
+            <option value="all" data-i18n="periodAll">Any date</option>
+            <option value="today" data-i18n="periodToday">Today</option>
+            <option value="yesterday" data-i18n="periodYesterday">Yesterday</option>
+            <option value="week" data-i18n="periodWeek">Last 7 days</option>
+            <option value="month" data-i18n="periodMonth">Last 30 days</option>
+            <option value="custom" data-i18n="periodCustom">Custom dates</option>
+          </select>
+        </label>
+        <label class="field">
+          <span data-i18n="galleryFrom">From</span>
+          <input id="from" type="date">
+        </label>
+        <label class="field">
+          <span data-i18n="galleryTo">To</span>
+          <input id="to" type="date">
+        </label>
+        <button id="clear-filter" class="link" type="button" data-i18n="galleryClearFilter" hidden>Show all</button>
+      </section>
+
+      <div id="empty" class="empty" hidden>
+        <strong id="empty-title"></strong>
+        <p id="empty-text"></p>
+      </div>
+      <div id="groups"></div>
+    </main>
+
+    <div id="drop" class="drop" hidden><span data-i18n="galleryDropHint">Drop the images to add them</span></div>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden>
+      <span id="toast-text"></span>
+      <button id="toast-action" class="link" type="button" hidden></button>
+    </div>
+
+    <template id="card-template">
+      <article class="card">
+        <button class="thumb" type="button">
+          <img alt="" loading="lazy" decoding="async" draggable="false">
+          <span class="unavailable" data-i18n="galleryUnavailable">Image unavailable</span>
+          <span class="badge" data-i18n="galleryLinkBadge" hidden>Link only</span>
+        </button>
+        <div class="details">
+          <strong class="name"></strong>
+          <span class="meta"></span>
+        </div>
+        <div class="actions">
+          <button class="send" type="button">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="13" rx="2"/>
+              <path d="M8 21h8M12 17v4M8.5 13.5l6-5M11 8.5h3.5V12"/>
+            </svg>
+            <span data-i18n="gallerySendShort">Second monitor</span>
+          </button>
+          <button class="delete" type="button">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+    </template>
+
+    <script src="shared/image-tools.js"></script>
+    <script src="shared/gallery-store.js"></script>
+    <script src="gallery.js"></script>
+  </body>
+</html>

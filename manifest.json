@@ -44,9 +44,11 @@
    },
    "permissions": [
       "activeTab",
+      "contextMenus",
       "scripting",
       "storage",
-      "system.display"
+      "system.display",
+      "unlimitedStorage"
    ],
    "version": "2.1.0"
 }

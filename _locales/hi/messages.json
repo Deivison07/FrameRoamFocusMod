@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "फ़ुलस्क्रीन (F)"
    },
+   "imageMenuGallery": {
+      "message": "चित्र गैलरी में जोड़ें"
+   },
+   "imageMenuScreen": {
+      "message": "दूसरे मॉनिटर पर भेजें"
+   },
    "localProcessing": {
       "message": "डिवाइस पर प्रोसेसिंग"
    },

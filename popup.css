@@ -62,6 +62,8 @@
 }
 
 .settings-button:hover { color: white; background: #ffffff14; }
+.header-actions { display: flex; gap: 6px; margin-left: auto; }
+.header-actions .settings-button { margin-left: 0; }
 .settings-button:focus-visible { outline: 2px solid #b9baff; outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) {

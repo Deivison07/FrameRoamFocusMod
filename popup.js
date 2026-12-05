@@ -19,6 +19,18 @@ document.querySelectorAll('[data-i18n-title]').forEach(element => {
   element.title = t(element.dataset.i18nTitle);
 });
 document.querySelector('#settings').addEventListener('click', () => chrome.runtime.openOptionsPage());
+document.querySelector('#gallery').addEventListener('click', async () => {
+  // Brings back a gallery tab that is already open instead of opening another one.
+  const url = chrome.runtime.getURL('gallery.html');
+  const [open] = await chrome.runtime.getContexts?.({ contextTypes: ['TAB'], documentUrls: [url] }) ?? [];
+  if (open?.tabId >= 0) {
+    await chrome.tabs.update(open.tabId, { active: true });
+    await chrome.windows.update(open.windowId, { focused: true });
+  } else {
+    await chrome.tabs.create({ url });
+  }
+  window.close();
+});
 
 function setStatus(message, state = 'loading') {
   status.textContent = message;

@@ -14,6 +14,12 @@
    "fullscreen": {
       "message": "全画面 (F)"
    },
+   "imageMenuGallery": {
+      "message": "画像ギャラリーに追加"
+   },
+   "imageMenuScreen": {
+      "message": "2台目のモニターに送る"
+   },
    "localProcessing": {
       "message": "端末内で処理"
    },

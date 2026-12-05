@@ -56,6 +56,143 @@
    "fullscreenUnavailable": {
       "message": "Fullscreen is unavailable."
    },
+   "galleryAddLocal": {
+      "message": "Add from computer"
+   },
+   "galleryAddedOne": {
+      "message": "1 image added"
+   },
+   "galleryAddedOther": {
+      "message": "$COUNT$ images added",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "galleryClearFilter": {
+      "message": "Show all"
+   },
+   "galleryCountOne": {
+      "message": "1 image"
+   },
+   "galleryCountOther": {
+      "message": "$COUNT$ images",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "galleryDelete": {
+      "message": "Delete"
+   },
+   "galleryDeleted": {
+      "message": "Image deleted"
+   },
+   "galleryDropHint": {
+      "message": "Drop the images to add them"
+   },
+   "galleryEmpty": {
+      "message": "No images yet"
+   },
+   "galleryEmptyHint": {
+      "message": "Add images from your computer, drag them here or paste them with Ctrl+V. On any site, right-click an image and choose FrameRoam Focus › Add to the image gallery."
+   },
+   "galleryFrom": {
+      "message": "From"
+   },
+   "galleryFromComputer": {
+      "message": "Computer"
+   },
+   "galleryLinkBadge": {
+      "message": "Link only"
+   },
+   "galleryLinkOnly": {
+      "message": "The site did not allow a copy, so only the image address was saved. It may stop loading if the site removes it."
+   },
+   "galleryNoMatch": {
+      "message": "No images were added in this period"
+   },
+   "galleryOpenFailed": {
+      "message": "The image could not be opened on the second monitor."
+   },
+   "galleryOpenSource": {
+      "message": "Open the page the image came from"
+   },
+   "galleryPeriod": {
+      "message": "Added on"
+   },
+   "gallerySendShort": {
+      "message": "Second monitor"
+   },
+   "gallerySendToScreen": {
+      "message": "Show on the second monitor"
+   },
+   "galleryShowing": {
+      "message": "$SHOWN$ of $TOTAL$ images",
+      "placeholders": {
+         "shown": {
+            "content": "$1"
+         },
+         "total": {
+            "content": "$2"
+         }
+      }
+   },
+   "gallerySkipped": {
+      "message": "Skipped, not images: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1"
+         }
+      }
+   },
+   "galleryTitle": {
+      "message": "Image gallery"
+   },
+   "galleryTo": {
+      "message": "To"
+   },
+   "galleryUnavailable": {
+      "message": "Image unavailable"
+   },
+   "galleryUndo": {
+      "message": "Undo"
+   },
+   "imageActualSize": {
+      "message": "Actual size (1)"
+   },
+   "imageClose": {
+      "message": "Close (Esc)"
+   },
+   "imageFit": {
+      "message": "Fit to screen (0)"
+   },
+   "imageHint": {
+      "message": "Scroll to zoom · Drag to move · Double-click to fit"
+   },
+   "imageLoadFailed": {
+      "message": "This image could not be loaded. The site may block it outside its own page."
+   },
+   "imageLoading": {
+      "message": "Loading image…"
+   },
+   "imageMenuGallery": {
+      "message": "Add to the image gallery"
+   },
+   "imageMenuScreen": {
+      "message": "Send to the second monitor"
+   },
+   "imagePreview": {
+      "message": "Second screen to scale. Scroll to zoom and drag to move the image."
+   },
+   "imageSameScreen": {
+      "message": "Same monitor: the image opened in the window beside this one"
+   },
+   "imageTitle": {
+      "message": "Image"
+   },
    "localProcessing": {
       "message": "On-device"
    },
@@ -127,6 +264,24 @@
    },
    "optionsYoutubeButton": {
       "message": "Show a second-screen button in the YouTube player bar"
+   },
+   "periodAll": {
+      "message": "Any date"
+   },
+   "periodCustom": {
+      "message": "Custom dates"
+   },
+   "periodMonth": {
+      "message": "Last 30 days"
+   },
+   "periodToday": {
+      "message": "Today"
+   },
+   "periodWeek": {
+      "message": "Last 7 days"
+   },
+   "periodYesterday": {
+      "message": "Yesterday"
    },
    "playPause": {
       "message": "Play or pause (Space)"

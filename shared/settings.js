@@ -64,5 +64,5 @@ const computePlacement = (settings, displays, browserBounds, lastBounds) => {
   };
 };
 
-globalThis.FrameRoamSettings = Object.freeze({ DEFAULTS, load, save, subscribe, computePlacement });
+globalThis.FrameRoamSettings = Object.freeze({ DEFAULTS, load, save, subscribe, computePlacement, pickDisplay, displayAt });
 })();
