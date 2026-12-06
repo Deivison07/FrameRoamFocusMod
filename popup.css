@@ -41,6 +41,8 @@
   transition: background 0.16s, border-color 0.16s, color 0.16s;
 }
 
+/* display: flex above would otherwise keep the button visible while it is hidden. */
+.close-button[hidden] { display: none; }
 .close-button:hover:not(:disabled) { color: white; border-color: #ff6d7a66; background: #ff6d7a1a; }
 .close-button:focus-visible { outline: 2px solid #b9baff; outline-offset: 3px; }
 .close-button:disabled { color: #777783; cursor: wait; }
@@ -62,7 +64,8 @@
 }
 
 .settings-button:hover { color: white; background: #ffffff14; }
-.header-actions { display: flex; gap: 6px; margin-left: auto; }
+/* Beats ".brand > span:not(.mark)" in popup-base.css, which stacks the brand text. */
+.brand > span.header-actions { display: flex; gap: 6px; margin-left: auto; }
 .header-actions .settings-button { margin-left: 0; }
 .settings-button:focus-visible { outline: 2px solid #b9baff; outline-offset: 2px; }
 
