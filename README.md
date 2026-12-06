@@ -6,6 +6,10 @@ segundo monitor.
 > Esta é uma versão modificada e **não oficial** da extensão [FrameRoam Focus](https://frameroam.workningen.com)
 > 2.0.0. Ela não é publicada nem mantida pelos autores da extensão original. Veja [Créditos](#créditos).
 
+![À esquerda, a janela de controle mostra a segunda tela em escala, com a foto de uma água-viva ampliada e a parte que ficou de fora em transparência. À direita, a mesma foto em tela cheia no segundo monitor.](docs/screenshots/viewer.jpg)
+
+*À esquerda, a janela de controle no monitor principal. À direita, o que aparece no segundo monitor.*
+
 ## O que ela faz
 
 - **Vídeos em janela própria.** Abre o vídeo da aba numa janela à parte, com rotação, zoom, tela cheia,
@@ -36,8 +40,13 @@ extensão em `chrome://extensions`.
 ### Vídeos
 
 1. Abra uma página com um vídeo e clique no ícone da extensão.
+
+   <img src="docs/screenshots/popup.png" width="350" alt="Popup da extensão com o aviso Vídeo em reprodução encontrado e os botões Abrir player e Fechar player.">
+
 2. Clique em **Abrir player**. O vídeo abre numa janela própria, no monitor definido nas configurações.
    Para fechar, use **Fechar player**.
+
+![Player em janela própria mostrando um vídeo de Yosemite, com os controles de rotação, zoom, tamanho da janela e tela cheia no alto, e a barra de reprodução e o volume embaixo.](docs/screenshots/player.jpg)
 
 No YouTube há também um botão de segunda tela na barra do próprio player. Ele pode ser desligado nas
 configurações.
@@ -83,6 +92,8 @@ recebe o selo **Só o link**. Essa imagem deixa de aparecer se o site a remover.
 As imagens são agrupadas pelo dia em que foram adicionadas. Para filtrar, use **Adicionadas em**: Hoje,
 Ontem, Últimos 7 dias, Últimos 30 dias ou Datas personalizadas (De / Até).
 
+![Galeria de imagens filtrada pelos últimos 7 dias, com as fotos agrupadas em Hoje e Ontem. Cada cartão mostra o nome, a hora, a origem (Computador ou o site), o tamanho e o botão Segundo monitor; uma das fotos tem o selo Só o link.](docs/screenshots/gallery.jpg)
+
 Para mostrar uma imagem no segundo monitor, clique na miniatura ou em **Segundo monitor**. Ao excluir uma
 imagem, aparece a opção **Desfazer** por alguns segundos.
 
@@ -98,6 +109,8 @@ Na janela de controle, clique em **Plano de fundo** ou aperte <kbd>B</kbd>. As o
 
 A escolha aparece na hora na segunda tela e fica salva para as próximas imagens.
 
+![Painel de plano de fundo aberto na janela de controle, com a opção A própria imagem, desfocada escolhida. No segundo monitor, uma foto vertical da Ponte de Manhattan aparece sobre uma versão desfocada dela mesma.](docs/screenshots/background.jpg)
+
 ### Configurações
 
 Para abrir as configurações, use o botão de ajustes no popup, ou clique com o botão direito no ícone da
@@ -111,6 +124,8 @@ extensão e escolha **Opções**.
 | Fechar o player quando o vídeo terminar (anúncios do YouTube são ignorados) | vídeos |
 | Ao trocar de vídeo, reabrir o player com o vídeo que está tocando | vídeos |
 | Mostrar o botão de segunda tela na barra do player do YouTube | vídeos |
+
+<img src="docs/screenshots/options.jpg" width="520" alt="Página de configurações com o mapa dos dois monitores, o campo Monitor e a nota de que ele também vale para as imagens, a posição na tela, a largura e a altura, e as opções de comportamento.">
 
 ## Atalhos de teclado
 
@@ -206,3 +221,5 @@ O projeto não tem etapa de build: os arquivos são carregados no Chrome como es
 - **Fotos de plano de fundo:** [Unsplash](https://unsplash.com), sob a
   [Licença Unsplash](https://unsplash.com/license). Os fotógrafos estão listados em
   [backgrounds/CREDITS.md](backgrounds/CREDITS.md).
+- **Fotos das capturas de tela:** também do Unsplash. Os créditos estão em
+  [docs/screenshots/CREDITS.md](docs/screenshots/CREDITS.md).
