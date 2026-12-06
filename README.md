@@ -174,7 +174,7 @@ Na própria segunda tela, <kbd>F</kbd> liga e desliga a tela cheia e <kbd>Esc</k
 | `storage` | Salvar as configurações, a última posição do player e o plano de fundo escolhido. |
 | `system.display` | Saber quais monitores existem e o tamanho de cada um. |
 | `unlimitedStorage` | Deixar a galeria guardar muitas imagens. |
-| Acesso a `youtube.com` | Mostrar o botão de segunda tela no player do YouTube. |
+| Acesso a `www.youtube.com` | Mostrar o botão de segunda tela no player do YouTube e recolocá-lo nas abas do YouTube que já estavam abertas quando a extensão é atualizada. |
 
 ## Privacidade
 
