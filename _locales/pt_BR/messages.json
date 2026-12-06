@@ -1,4 +1,90 @@
 {
+   "backgroundButton": {
+      "message": "Plano de fundo (B)"
+   },
+   "backgroundColors": {
+      "message": "Cores e degradês"
+   },
+   "backgroundCustom": {
+      "message": "Outra cor"
+   },
+   "backgroundImages": {
+      "message": "Imagens"
+   },
+   "backgroundPhotoBy": {
+      "message": "$NAME$ — foto de $AUTHOR$ no Unsplash",
+      "placeholders": {
+         "author": {
+            "content": "$2"
+         },
+         "name": {
+            "content": "$1"
+         }
+      }
+   },
+   "backgroundTitle": {
+      "message": "Plano de fundo"
+   },
+   "bg_aurora": {
+      "message": "Aurora boreal"
+   },
+   "bg_black": {
+      "message": "Preto"
+   },
+   "bg_blur": {
+      "message": "A própria imagem, desfocada"
+   },
+   "bg_canyon": {
+      "message": "Cânion"
+   },
+   "bg_city": {
+      "message": "Cidade ao entardecer"
+   },
+   "bg_clouds": {
+      "message": "Nuvens"
+   },
+   "bg_fjord": {
+      "message": "Fiorde"
+   },
+   "bg_forest": {
+      "message": "Verde-floresta"
+   },
+   "bg_graphite": {
+      "message": "Grafite"
+   },
+   "bg_gray": {
+      "message": "Cinza"
+   },
+   "bg_indigo": {
+      "message": "Índigo"
+   },
+   "bg_mountains": {
+      "message": "Montanhas"
+   },
+   "bg_navy": {
+      "message": "Azul-marinho"
+   },
+   "bg_ocean": {
+      "message": "Oceano"
+   },
+   "bg_sand": {
+      "message": "Areia"
+   },
+   "bg_storm": {
+      "message": "Mar em tempestade"
+   },
+   "bg_sunset": {
+      "message": "Pôr do sol"
+   },
+   "bg_waves": {
+      "message": "Ondas"
+   },
+   "bg_white": {
+      "message": "Branco"
+   },
+   "bg_wine": {
+      "message": "Vinho"
+   },
    "closePlayer": {
       "message": "Fechar player"
    },
@@ -231,6 +317,9 @@
    },
    "optionsMonitor": {
       "message": "Monitor"
+   },
+   "optionsMonitorImagesHint": {
+      "message": "As imagens enviadas ao segundo monitor também abrem neste monitor: em tela cheia num outro monitor ou, no monitor do navegador, numa janela ao lado do controle. As demais opções daqui valem só para vídeos."
    },
    "optionsNoSavedPosition": {
       "message": "Nenhuma posição salva ainda."

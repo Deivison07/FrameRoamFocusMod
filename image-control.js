@@ -15,6 +15,11 @@ const zoomLabel = document.querySelector('#zoom');
 const screenInfo = document.querySelector('#screen-info');
 const imageInfo = document.querySelector('#image-info');
 const fullscreenButton = document.querySelector('#fullscreen');
+const backdrop = document.querySelector('#backdrop');
+const backgroundButton = document.querySelector('#background');
+const backgroundPanel = document.querySelector('#bg-panel');
+const customColor = document.querySelector('#bg-custom');
+const backgrounds = globalThis.FrameRoamBackgrounds;
 
 const ZOOM_STEP = 1.25;
 // x and y are the offset of the image centre from the screen centre, in the second screen's
@@ -31,6 +36,11 @@ let objectUrl = null;
 let mini = { left: 0, top: 0, width: 0, height: 0, k: 1 };
 let drag = null;
 let renderFrame = 0;
+let background = backgrounds.resolve(null);
+let paintedBackground = '';
+let backgroundSaveTimer;
+const blurPreview = document.createElement('span');
+blurPreview.className = 'blur-preview';
 
 document.documentElement.lang = t('@@ui_locale').replace('_', '-');
 document.documentElement.dir = t('@@bidi_dir');
@@ -99,6 +109,12 @@ function render() {
     const centerY = mini.height / 2 + view.y * mini.k;
     place(live, centerX, centerY, width, height);
     place(ghost, mini.left + centerX, mini.top + centerY, width, height);
+  }
+  // The miniature shows the same background, its blur scaled down with the screen.
+  const painted = [background.id, background.value, image?.src, mini.k].join('|');
+  if (painted !== paintedBackground) {
+    paintedBackground = painted;
+    backgrounds.paint(screenBox, backdrop, background, { imageSrc: image?.src ?? '', blur: 48 * mini.k });
   }
   zoomLabel.textContent = image ? `${Math.round(view.scale * 100)}%` : '–';
   const size = `${Math.round(viewport.width)}×${Math.round(viewport.height)}`;
@@ -280,6 +296,7 @@ async function loadSource(source) {
   image = { src, name, width: size.width || viewport.width, height: size.height || viewport.height };
   ghost.src = src;
   live.src = src;
+  blurPreview.style.background = `url("${src}") center / cover`;
   live.alt = name;
   message.textContent = '';
   view.scale = fitScale();
@@ -332,8 +349,75 @@ stage.addEventListener('pointerup', endDrag);
 stage.addEventListener('pointercancel', endDrag);
 stage.addEventListener('dblclick', () => fitView());
 
+function syncBackgroundPanel() {
+  backgroundPanel.querySelectorAll('.swatch').forEach(swatch => {
+    swatch.setAttribute('aria-pressed', String(swatch.dataset.id === background.id));
+  });
+  document.querySelector('#bg-custom-row').classList.toggle('selected', background.id === 'custom');
+  if (background.kind === 'color') customColor.value = background.value;
+}
+
+// Shown here at once; the second screen follows through the saved choice.
+function chooseBackground(choice) {
+  background = backgrounds.resolve(choice);
+  syncBackgroundPanel();
+  scheduleRender();
+  clearTimeout(backgroundSaveTimer);
+  backgroundSaveTimer = setTimeout(() => {
+    backgroundSaveTimer = null;
+    backgrounds.save(choice);
+  }, choice.id === 'custom' ? 120 : 0);
+}
+
+function buildBackgroundPanel() {
+  const swatch = preset => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'swatch';
+    button.dataset.id = preset.id;
+    const label = preset.author ? t('backgroundPhotoBy', [t(preset.label), preset.author]) : t(preset.label);
+    button.title = label;
+    button.setAttribute('aria-label', label);
+    if (preset.kind === 'color' || preset.kind === 'gradient') button.style.background = preset.value;
+    else if (preset.kind === 'image') button.style.backgroundImage = `url("${chrome.runtime.getURL(preset.thumb)}")`;
+    else button.append(blurPreview);
+    button.addEventListener('click', () => chooseBackground({ id: preset.id }));
+    return button;
+  };
+  const flat = ['color', 'gradient'];
+  document.querySelector('#bg-colors').append(...backgrounds.PRESETS.filter(preset => flat.includes(preset.kind)).map(swatch));
+  document.querySelector('#bg-images').append(...backgrounds.PRESETS.filter(preset => !flat.includes(preset.kind)).map(swatch));
+}
+
+function toggleBackgroundPanel(open = backgroundPanel.hidden) {
+  backgroundPanel.hidden = !open;
+  backgroundButton.setAttribute('aria-expanded', String(open));
+  if (open) (backgroundPanel.querySelector('[aria-pressed="true"]') ?? customColor).focus();
+}
+
+backgroundButton.addEventListener('click', () => toggleBackgroundPanel());
+customColor.addEventListener('input', () => chooseBackground({ id: 'custom', color: customColor.value }));
+document.addEventListener('pointerdown', event => {
+  if (backgroundPanel.hidden || backgroundPanel.contains(event.target) || backgroundButton.contains(event.target)) return;
+  toggleBackgroundPanel(false);
+});
+buildBackgroundPanel();
+backgrounds.subscribe(next => {
+  // A choice still waiting to be saved is newer than what storage reports.
+  if (backgroundSaveTimer) return;
+  background = next;
+  syncBackgroundPanel();
+  scheduleRender();
+});
+
 addEventListener('keydown', event => {
   if (event.ctrlKey || event.metaKey || event.altKey) return;
+  if (event.key === 'Escape' && !backgroundPanel.hidden) {
+    event.preventDefault();
+    toggleBackgroundPanel(false);
+    backgroundButton.focus();
+    return;
+  }
   if (event.target instanceof HTMLButtonElement && (event.key === 'Enter' || event.key === ' ')) return;
   const step = event.shiftKey ? 100 : 20;
   const actions = {
@@ -345,6 +429,7 @@ addEventListener('keydown', event => {
     1: actualSize,
     r: rotate,
     f: toggleFullscreen,
+    b: () => toggleBackgroundPanel(),
     escape: closeAll,
     arrowleft: () => moveBy(-step, 0),
     arrowright: () => moveBy(step, 0),

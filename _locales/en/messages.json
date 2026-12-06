@@ -1,4 +1,90 @@
 {
+   "backgroundButton": {
+      "message": "Background (B)"
+   },
+   "backgroundColors": {
+      "message": "Colors and gradients"
+   },
+   "backgroundCustom": {
+      "message": "Other color"
+   },
+   "backgroundImages": {
+      "message": "Images"
+   },
+   "backgroundPhotoBy": {
+      "message": "$NAME$ — photo by $AUTHOR$ on Unsplash",
+      "placeholders": {
+         "author": {
+            "content": "$2"
+         },
+         "name": {
+            "content": "$1"
+         }
+      }
+   },
+   "backgroundTitle": {
+      "message": "Background"
+   },
+   "bg_aurora": {
+      "message": "Northern lights"
+   },
+   "bg_black": {
+      "message": "Black"
+   },
+   "bg_blur": {
+      "message": "The image itself, blurred"
+   },
+   "bg_canyon": {
+      "message": "Canyon"
+   },
+   "bg_city": {
+      "message": "City at dusk"
+   },
+   "bg_clouds": {
+      "message": "Clouds"
+   },
+   "bg_fjord": {
+      "message": "Fjord"
+   },
+   "bg_forest": {
+      "message": "Forest green"
+   },
+   "bg_graphite": {
+      "message": "Graphite"
+   },
+   "bg_gray": {
+      "message": "Gray"
+   },
+   "bg_indigo": {
+      "message": "Indigo"
+   },
+   "bg_mountains": {
+      "message": "Mountains"
+   },
+   "bg_navy": {
+      "message": "Navy blue"
+   },
+   "bg_ocean": {
+      "message": "Ocean"
+   },
+   "bg_sand": {
+      "message": "Sand"
+   },
+   "bg_storm": {
+      "message": "Stormy sea"
+   },
+   "bg_sunset": {
+      "message": "Sunset"
+   },
+   "bg_waves": {
+      "message": "Waves"
+   },
+   "bg_white": {
+      "message": "White"
+   },
+   "bg_wine": {
+      "message": "Wine"
+   },
    "closePlayer": {
       "message": "Close player"
    },
@@ -231,6 +317,9 @@
    },
    "optionsMonitor": {
       "message": "Monitor"
+   },
+   "optionsMonitorImagesHint": {
+      "message": "Images sent to the second monitor also open on this monitor: fullscreen on another monitor, or in a window beside the controls on the browser's monitor. The other options here are for videos only."
    },
    "optionsNoSavedPosition": {
       "message": "No position saved yet."

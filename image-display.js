@@ -3,12 +3,17 @@
 const t = (key, substitutions) => chrome.i18n.getMessage(key, substitutions) || key;
 const channel = new BroadcastChannel('frameroam-image');
 const image = document.querySelector('#image');
+const backdrop = document.querySelector('#backdrop');
+const backgrounds = globalThis.FrameRoamBackgrounds;
+let background = backgrounds.resolve(null);
 let source = '';
 let view = null;
 let idleTimer;
 
 document.documentElement.lang = t('@@ui_locale').replace('_', '-');
 document.documentElement.dir = t('@@bidi_dir');
+
+const paintBackground = () => backgrounds.paint(document.body, backdrop, background, { imageSrc: source });
 
 function render() {
   image.hidden = !source || !view;
@@ -30,6 +35,7 @@ channel.addEventListener('message', ({ data }) => {
     else image.removeAttribute('src');
     image.alt = data.name || '';
     document.title = data.name ? `${data.name} · ${t('extensionName')}` : t('extensionName');
+    paintBackground();
     render();
   } else if (data?.type === 'view') {
     view = data;
@@ -58,6 +64,11 @@ addEventListener('keydown', async event => {
   const fullscreen = current.state === 'fullscreen';
   if (key === 'escape' && !fullscreen) return;
   await chrome.windows.update(current.id, { state: fullscreen ? 'normal' : 'fullscreen' });
+});
+
+backgrounds.subscribe(next => {
+  background = next;
+  paintBackground();
 });
 
 document.body.classList.add('idle');

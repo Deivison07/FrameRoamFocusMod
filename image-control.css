@@ -15,7 +15,7 @@ body {
   background: #0b0b11;
 }
 
-.app { display: grid; grid-template-rows: auto 1fr auto; height: 100%; }
+.app { position: relative; display: grid; grid-template-rows: auto 1fr auto; height: 100%; }
 
 .toolbar {
   display: flex;
@@ -80,6 +80,7 @@ button[aria-pressed="true"] { border-color: #8f91ff; background: #696bf0; }
 
 /* The part of the image that falls outside the second screen stays visible, faded. */
 .ghost { opacity: 0.28; }
+.stage .backdrop { left: -6%; top: -6%; width: 112%; height: 112%; object-fit: cover; }
 
 .screen {
   position: absolute;
@@ -116,6 +117,64 @@ button[aria-pressed="true"] { border-color: #8f91ff; background: #696bf0; }
 }
 
 .hint { margin-inline-start: auto; color: #747482; }
+
+.bg-panel {
+  position: absolute;
+  z-index: 5;
+  top: 60px;
+  right: 12px;
+  display: grid;
+  width: min(304px, calc(100% - 24px));
+  max-height: calc(100% - 110px);
+  overflow: auto;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid #ffffff21;
+  border-radius: 14px;
+  background: #14141bf7;
+  box-shadow: 0 18px 48px #000a;
+}
+
+.bg-panel strong { font-size: 13px; }
+
+.bg-section {
+  margin: 2px 0 0;
+  color: #9b9bab;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.swatches { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.swatches.photos { grid-template-columns: repeat(3, 1fr); }
+
+.swatch {
+  position: relative;
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 1;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid #ffffff2e;
+  border-radius: 9px;
+  background-position: center;
+  background-size: cover;
+}
+
+.photos .swatch { aspect-ratio: 16 / 9; }
+.swatch[aria-pressed="true"] { border-color: transparent; outline: 2px solid #a9aaff; outline-offset: 2px; }
+
+.blur-preview {
+  position: absolute;
+  inset: -8px;
+  background: linear-gradient(135deg, #6f70f5, #0ea5e9) center / cover;
+  filter: blur(4px) brightness(0.7);
+}
+
+.custom-color { display: flex; align-items: center; gap: 10px; color: #d8d8e2; font-size: 12px; cursor: pointer; }
+.custom-color input { width: 36px; height: 26px; padding: 0; border: 1px solid #ffffff2e; border-radius: 7px; background: none; cursor: pointer; }
+.custom-color.selected input { outline: 2px solid #a9aaff; outline-offset: 2px; }
 
 @media (max-width: 560px) {
   .brand-dot, .name { display: none; }
